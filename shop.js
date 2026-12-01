@@ -99,7 +99,7 @@ const products = [
         tagline: 'General Purpose Tile Adhesive · 20kg',
         price: 650,
         unit: 'bag',
-        image: 'images/power pak.jpeg',
+        image: 'images/power-pak.jpeg',
         badge: 'Coming Soon',
         stock: '',
         available: false,
