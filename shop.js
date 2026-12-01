@@ -67,30 +67,30 @@ const products = [
         details: 'product-powerplus.html'
     },
     {
-        id: 'rk-c2-tile-bond',
+        id: 'max-c2te-tile-bond',
         category: 'bond',
-        name: 'RK Tile Bond (C2)',
-        tagline: 'Heavy Duty C2 Quality Bond · 20kg',
-        price: 2500,
+        name: 'Max C2TE Tile Bond',
+        tagline: 'Ultra-Performance C2TE Adhesive · 20kg',
+        price: 3200,
         unit: 'bag',
-        image: 'images/rk-main-c2.png',
-        badge: 'C2 Grade',
-        stock: 'In Stock',
-        available: true,
-        details: 'product-rk-c2.html'
+        image: 'images/max-c2te.png',
+        badge: 'Coming Soon',
+        stock: 'Coming Soon',
+        available: false,
+        details: 'product-max-c2te.html'
     },
     {
-        id: '10x-c2te-tile-bond',
+        id: 't-fix-tile-bond',
         category: 'bond',
-        name: '10X Tile Bond (C2TE)',
-        tagline: 'Extra Performance C2TE Quality Adhesive · 20kg',
-        price: 3500,
+        name: 'T-Fix Tile Bond',
+        tagline: 'Heavy Duty Structural Adhesive · 20kg',
+        price: 680,
         unit: 'bag',
-        image: 'images/10X-main-c2te.png',
+        image: 'images/t-fix.png',
         badge: 'Coming Soon',
-        stock: '',
+        stock: 'Coming Soon',
         available: false,
-        details: 'product-10x-c2te.html'
+        details: 'product-t-fix.html'
     },
     {
         id: 'power-pak-bond',

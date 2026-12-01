@@ -149,10 +149,10 @@ function toggleOrder() {
 const PowerPakProductMap = {
   'powerplus-bond': { id: 'powerplus-bond', name: 'PowerPlus Bond', price: 650, image: 'images/powerplus-main.png' },
   'rk-tile-bond': { id: 'rk-tile-bond', name: 'RK Tile Bond', price: 680, image: 'images/rk-main.jpeg' },
-  'rk-c2-tile-bond': { id: 'rk-c2-tile-bond', name: 'RK Tile Bond (C2)', price: 1500, image: 'images/rk-main-c2.png' },
+  't-fix-tile-bond': { id: 't-fix-tile-bond', name: 'T-Fix Tile Bond', price: 680, image: 'images/t-fix.png' },
   'max-tile-bond': { id: 'max-tile-bond', name: 'MAX Tile Bond', price: 680, image: 'images/max-main.png' },
+  'max-c2te': { id: 'max-c2te-tile-bond', name: 'Max C2TE Tile Bond', price: 3200, image: 'images/max-c2te.png' },
   '10x-tile-bond': { id: '10x-tile-bond', name: '10X Tile Bond', price: 750, image: 'images/10X-main.png' },
-  '10x-tile-bond': { id: '10x-c2te-tile-bond', name: '10X Tile Bond', price: 3000, image: 'images/10X-main-c2te.png' },
   'power-pak-bond': { id: 'power-pak-bond', name: 'Power Pak Premium Bond', price: 650, image: 'images/power pak.jpeg' },
   'white-bond': { id: 'white-bond', name: 'Power Pak White Bond', price: 650, image: 'images/white-bond-main.png' }
 };
